@@ -1,0 +1,38 @@
+Environment variables & secrets
+
+.env
+.env.*
+!.env.example
+
+Virtual environments (uv / venv)
+
+.venv/
+venv/
+env/
+
+Python bytecode & cache
+
+pycache/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+Build & distribution artifacts
+
+build/
+dist/
+*.egg-info/
+
+IDE & editor settings (VS Code)
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+OS generated files
+
+.DS_Store
+Thumbs.db
