@@ -4,7 +4,6 @@ from dotenv import load_dotenv
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_groq import ChatGroq
-from langchain_pymupdf4llm import PyMuPDF4LLMLoader
 from pydantic import SecretStr
 
 
@@ -44,14 +43,6 @@ def main():
     for chunk in chain.stream(inputs):
         print(chunk, end="", flush=True)
     print()  # Adds a clean newline after streaming finishes
-
-    document = PyMuPDF4LLMLoader(file_path="D:\\Agentic_AI\\Court-trail.pdf").load()
-
-    print(document[0].metadata)
-
-    for doc in document:
-        print(f"--- Page {doc.metadata['page'] + 1} ---")
-        print(doc.page_content)
 
 
 if __name__ == "__main__":
